@@ -1,0 +1,1 @@
+window.SIMPATI_CONFIG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbyoVmNMAt0k68aUMA87W1zehqoCvMrjsVJms8qh1fZmTKhiianaG9g6NWozSqoBVBjN/exec' };
